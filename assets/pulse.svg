@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 96" role="img" aria-labelledby="pulse-title">
+  <title id="pulse-title">ЦЦР. Такт</title>
+  <g transform="translate(108 0) scale(-1 1)" fill="#873FBE">
+    <path d="M0 51 12 20 22 23 11 55Z"/>
+    <path d="M12 62 24 11 36 13 24 66Z"/>
+    <path d="M27 72 37 4 50 5 40 76Z"/>
+    <path d="M43 81 51 0 64 0 57 85Z"/>
+    <path d="M60 88 65 6 78 7 75 91Z"/>
+    <path d="M78 93 80 22 93 24 93 95Z"/>
+    <path d="M96 96 95 44 107 48 108 96Z"/>
+  </g>
+</svg>

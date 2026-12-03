@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 276" role="img" aria-labelledby="title">
+  <title id="title">ЦЦР — знак по эскизу</title>
+  <g fill="none" stroke="#111111" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 54 V212 H214 V54"/>
+    <path d="M214 212 H238 V246"/>
+    <path d="M278 54 V212 H432 V54"/>
+    <path d="M432 212 H452 V246"/>
+    <path d="M494 54 V246"/>
+    <path d="M530 54 H640"/>
+    <path d="M584 94 H640"/>
+    <path d="M530 134 H640"/>
+  </g>
+</svg>
