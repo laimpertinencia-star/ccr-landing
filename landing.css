@@ -226,3 +226,64 @@ body{font-size:var(--text-body);line-height:var(--reading-line)}
   .gallery-copy .text-link{margin-top:22px}
   .gallery-copy .gallery-fine{margin-top:20px}
 }
+
+/* Mobile control geometry and Russian text composition. */
+p,li,figcaption,.product-name,.gallery-copy,.book-cta-copy{word-break:normal;overflow-wrap:normal;text-wrap:pretty;hyphens:manual}
+h2,h3{text-wrap:balance}
+button,a{max-width:100%}
+.button{height:auto;min-width:0;max-width:100%;white-space:normal;word-break:normal;overflow-wrap:normal;text-align:center;justify-content:center;line-height:1.45}
+.control-label{display:block;min-width:0;max-width:100%;text-wrap:balance}
+.control-icon{display:inline-block;flex:none;line-height:1;white-space:nowrap}
+.small-cta,.menu-toggle{min-width:0;white-space:normal;line-height:1.4;text-align:center}
+.concept-inner,.concept-inner nav,.concept-inner nav a,.concept-inner .version,.book-cta-copy,.main-nav,.filters,.stack-tabs,.gallery-rail{min-width:0}
+.concept-inner nav a{display:flex;align-items:center;justify-content:center;white-space:normal;text-align:center;line-height:1.3;height:auto;min-height:44px;text-wrap:balance}
+.concept-inner .version{align-self:center;justify-content:flex-start;max-width:100%;height:auto;min-height:48px;line-height:1.35}
+.book-cta-copy strong{display:block;text-wrap:balance}
+.book-cta-icon{flex-shrink:0}
+.filters button,.stack-tabs button{min-width:0;white-space:normal;line-height:1.4;min-height:48px;height:auto;text-wrap:balance}
+.filters button span{flex:none}
+.stack-tabs{align-items:stretch}
+.stack-tabs button{display:flex;align-items:center;padding-top:12px;padding-bottom:16px}
+.gallery-choice{min-width:0;max-width:none}
+.gallery-choice span{white-space:normal;text-wrap:balance;line-height:1.4}
+.gallery-copy .text-link,.product-link{display:inline-block;max-width:100%;line-height:1.5;padding-top:8px;padding-bottom:8px}
+.enlarge-label{white-space:normal;max-width:calc(100% - 28px);line-height:1.4;text-align:center}
+.dialog-controls span{min-width:0;text-align:center;line-height:1.4}
+.dialog-controls{gap:15px}
+.dialog-controls button{flex:none;min-width:44px;min-height:44px;line-height:1}
+.sticker-drawer>summary{white-space:normal;line-height:1.5}
+@media(max-width:760px){
+ .concept-inner{gap:8px 12px}
+ .concept-inner nav{padding:3px;gap:3px;max-width:100%;align-items:stretch}
+ .concept-inner nav a{flex:1 1 0;min-width:0;max-width:none;padding:10px 7px;font-size:14px;letter-spacing:-.01em}
+ .concept-inner .version{width:100%;justify-content:center;margin:0;padding:8px 12px;min-height:46px}
+ .book-cta-copy strong{font-size:15px;line-height:1.3}
+ .main-nav.open{max-width:100%;gap:12px}
+ .main-nav a{min-height:44px;padding:10px 12px;display:flex;align-items:center;justify-content:flex-start;white-space:normal;line-height:1.4}
+ html{scroll-padding-top:205px}
+ .section{scroll-margin-top:200px}
+}
+@media(max-width:540px){
+ .actions{display:flex;flex-direction:column;align-items:stretch;gap:16px}
+ .actions .button,.join-bottom .button{display:flex;width:100%;padding:16px 18px;gap:16px;min-height:56px;font-size:16px}
+ .actions .text-link{display:flex;align-items:center;justify-content:center;min-height:44px;margin:0;padding:8px 0;line-height:1.5;text-align:center;white-space:normal;text-wrap:balance}
+ .filters button{flex:0 0 auto;min-width:0;max-width:100%;gap:12px;font-size:15px}
+ .stack-tabs{gap:20px}
+ .stack-tabs button{flex:0 0 auto;width:auto;max-width:160px;font-size:15px;line-height:1.4;min-height:62px}
+ .product summary{grid-template-columns:25px minmax(0,1fr) 24px;align-items:start}
+ .product-name{line-height:1.4}
+ .product-body{padding-left:0}
+ .plus{justify-self:end;flex:none}
+ .role-tags span,.tags span{max-width:100%;line-height:1.4;white-space:normal;text-wrap:balance}
+ .sticker-drawer summary span{max-width:100%;line-height:1.5}
+ .join-bottom .button{max-width:100%}
+ .footer-bottom a{max-width:100%;white-space:normal;line-height:1.6}
+}
+@media(max-width:360px){
+ .concept-inner nav a{padding-left:4px;padding-right:4px;font-size:13px;letter-spacing:-.02em}
+ .control-label{line-height:1.45}
+ .header .identity span{font-size:12px}
+ .header-inner{gap:10px}
+ .menu-toggle{gap:8px;padding-left:8px;font-size:14px}
+ .hero-bottom{grid-template-columns:1fr;gap:12px}
+}
