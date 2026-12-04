@@ -287,3 +287,106 @@ button,a{max-width:100%}
  .menu-toggle{gap:8px;padding-left:8px;font-size:14px}
  .hero-bottom{grid-template-columns:1fr;gap:12px}
 }
+
+/* The header shares one surface and one shape for its controls. */
+.header {
+  --nav-surface: #ede8ef;
+  --nav-border: #25173129;
+  --nav-radius: 8px;
+  background: color-mix(in srgb, var(--paper) 97%, transparent);
+  border-bottom-color: var(--nav-border);
+}
+.header-inner { height: 66px; }
+.header .main-nav { gap: 6px; }
+.header .main-nav a,
+.header .menu-toggle {
+  min-height: 44px;
+  padding: 9px 13px;
+  border: 1px solid transparent;
+  border-radius: var(--nav-radius);
+  font-size: .9375rem;
+  font-weight: 550;
+  line-height: 1.25;
+}
+.header .main-nav a:hover, .header .menu-toggle:hover { background: var(--nav-surface); }
+.header .main-nav .small-cta { border-color: var(--nav-border); color: var(--ink); }
+.header .concept-bar { padding: 0 0 10px; background: transparent; border: 0; }
+.header .concept-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  border: 1px solid var(--nav-border);
+  border-radius: 12px;
+  background: var(--nav-surface);
+}
+.header .concept-inner nav {
+  display: flex;
+  width: auto;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 3px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+.header .concept-inner nav a,
+.header .concept-inner .version {
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  border-radius: var(--nav-radius);
+  font-size: .9375rem;
+  font-weight: 550;
+  line-height: 1.25;
+  box-shadow: none;
+}
+.header .concept-inner nav a { flex: 0 1 auto; }
+.header .concept-inner nav a[aria-current="page"] { background: var(--ink); color: #fff; }
+.header .concept-inner nav a:not([aria-current]):hover { background: #fff9; }
+.header .concept-inner .version {
+  align-self: stretch;
+  justify-content: center;
+  width: auto;
+  margin: 0;
+  gap: 8px;
+  border-color: var(--nav-border);
+  background: color-mix(in srgb, var(--accent) 25%, #fff);
+  color: var(--ink);
+  text-align: center;
+}
+.header .concept-inner .version:hover,
+.header .concept-inner .version:focus-visible {
+  transform: none;
+  background: color-mix(in srgb, var(--accent) 45%, #fff);
+  border-color: #25173170;
+}
+.header .book-cta-icon {
+  width: 23px;
+  height: 23px;
+  border: 0;
+  background: none;
+  transform: none;
+}
+.header .book-cta-icon svg { width: 21px; height: 21px; }
+.header .book-cta-copy strong { font: inherit; }
+html { scroll-padding-top: 144px; }
+.section { scroll-margin-top: 12px; }
+@media (max-width: 760px) {
+  .header .main-nav { top: 66px; }
+}
+@media (max-width: 540px) {
+  .header-inner { height: 58px; }
+  .header .main-nav { top: 58px; }
+  .header .concept-inner nav { justify-content: stretch; }
+  .header .concept-inner nav a,
+  .header .concept-inner .version { padding: 8px 6px; font-size: .875rem; }
+  .header .concept-inner nav a { flex: 1 1 auto; }
+}
+@media (max-width: 440px) {
+  .header .concept-inner { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .header .concept-inner nav a { padding-inline: 5px; }
+  html { scroll-padding-top: 180px; }
+}
