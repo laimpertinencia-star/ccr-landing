@@ -390,3 +390,37 @@ html { scroll-padding-top: 144px; }
   .header .concept-inner nav a { padding-inline: 5px; }
   html { scroll-padding-top: 180px; }
 }
+
+
+/* Mobile navigation: keep the menu and concept controls in separate rows. */
+@media (max-width: 760px) {
+  .header .header-inner {
+    height: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: minmax(66px, auto) auto;
+    column-gap: 12px;
+    row-gap: 0;
+    align-items: center;
+  }
+  .header .header-inner > .identity { grid-column: 1; grid-row: 1; min-width: 0; }
+  .header .menu-toggle { grid-column: 2; grid-row: 1; color: var(--ink); flex-shrink: 0; }
+  .header .main-nav {
+    position: static;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    padding: 4px 0 12px;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    gap: 6px;
+    max-height: 50vh;
+    overflow-y: auto;
+  }
+  .header .main-nav.open { display: flex; }
+  .header .concept-bar { position: relative; }
+}
+@media (max-width: 540px) {
+  .header .header-inner { grid-template-rows: minmax(58px, auto) auto; }
+}
